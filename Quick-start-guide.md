@@ -16,3 +16,4 @@ Install MapWinGIS using the default settings that are suggested by the installer
 3. Setup the application. You will need to provide the following:<br>
 3.1. Folder where backup of GPX files will be saved<br>
 3.2. Folder in GPS devices where GPX files are located. For Garmin models, the folder is `Garmin\GPX`<br>
+3.3. Location of MS Access database. Click on the locate button to open a folder and click on the MDB file named `gps_gpx.mdb`
