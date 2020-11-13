@@ -9,4 +9,4 @@ GPX Manager is a database application for managing and viewing GPS data. GIS-lik
 Install MapWinGIS using the default settings that are suggested by the installer.
 
 ##### Installing GPX Manager
-1. GPX Manager is installed like how most Windows software are installed. However, it is strongly suggested not to install the software in the Program Files folder of windows but in a separate location. This will make it easier to maintain the software. The suggested folder to install the software is at **c:\GPXManager**
+1. GPX Manager is installed like how most Windows software are installed. However, it is strongly suggested not to install the software in the Program Files folder of windows but in a separate location. This will make it easier to maintain the software. The suggested folder to install the software is at **`c:\GPXManager`**
