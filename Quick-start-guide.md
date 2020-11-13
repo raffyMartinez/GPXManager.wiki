@@ -13,6 +13,6 @@ Install MapWinGIS using the default settings that are suggested by the installer
 
 2. After installing, you can open the start menu and scroll down to the list of installed software. You will see a folder named GPX Manager. Open the folder to see a shortcut to open the GPX Manager application.
 
-3. Setup the application. You will need to provide the following:
-3.1. Folder where backup of GPX files will be saved
-3.2. Folder in GPS devices where GPX files are located. For Garmin models, the folder is `Garmin\GPX`
+3. Setup the application. You will need to provide the following:<br>
+3.1. Folder where backup of GPX files will be saved<br>
+3.2. Folder in GPS devices where GPX files are located. For Garmin models, the folder is `Garmin\GPX`<br>
